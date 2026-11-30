@@ -702,5 +702,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ICNTUSD"
+ },
+ {
+  "date": "2026-12-01",
+  "sym": "PUMP",
+  "dist0": 1.47,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:PUMPFUSD"
+ },
+ {
+  "date": "2026-12-01",
+  "sym": "AVA",
+  "dist0": 5.18,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:AVAUSD"
  }
 ]
