@@ -718,5 +718,29 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:AVAUSD"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "MAGIC",
+  "dist0": 0.36,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:MAGICUSD"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "ORCA",
+  "dist0": 0.96,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ORCAUSD"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "UNI",
+  "dist0": 2.89,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:UNIUSD"
  }
 ]
