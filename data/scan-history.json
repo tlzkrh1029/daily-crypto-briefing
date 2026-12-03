@@ -750,5 +750,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:USELESSUSD"
+ },
+ {
+  "date": "2026-12-04",
+  "sym": "ORCA",
+  "dist0": 1.92,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ORCAUSD"
  }
 ]
