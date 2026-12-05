@@ -758,5 +758,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ORCAUSD"
+ },
+ {
+  "date": "2026-12-06",
+  "sym": "ALGO",
+  "dist0": 4.12,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ALGOUSD"
  }
 ]
