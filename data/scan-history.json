@@ -766,5 +766,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ALGOUSD"
+ },
+ {
+  "date": "2026-12-07",
+  "sym": "MAGIC",
+  "dist0": 3.09,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:MAGICUSD"
  }
 ]
