@@ -774,5 +774,45 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:MAGICUSD"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "Q",
+  "dist0": 0.02,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:QUACUSD"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "JUP",
+  "dist0": 0.15,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:JUPIUSD"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "GEOD",
+  "dist0": 0.21,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "ICNT",
+  "dist0": 2.63,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ICNTUSD"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "INJ",
+  "dist0": 5.24,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:INJUSD"
  }
 ]
