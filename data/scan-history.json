@@ -814,5 +814,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:INJUSD"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "SOON",
+  "dist0": 0.88,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:SOON2USD"
  }
 ]
