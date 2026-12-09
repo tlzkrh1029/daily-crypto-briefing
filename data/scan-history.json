@@ -822,5 +822,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:SOON2USD"
+ },
+ {
+  "date": "2026-12-10",
+  "sym": "ICNT",
+  "dist0": 3.99,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ICNTUSD"
+ },
+ {
+  "date": "2026-12-10",
+  "sym": "TRUST",
+  "dist0": 4.58,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:TRUSTIUSD"
  }
 ]
