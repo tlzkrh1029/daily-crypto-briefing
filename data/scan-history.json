@@ -838,5 +838,37 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:TRUSTIUSD"
+ },
+ {
+  "date": "2026-12-11",
+  "sym": "GMX",
+  "dist0": 0.34,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GMXUSD"
+ },
+ {
+  "date": "2026-12-11",
+  "sym": "IOTX",
+  "dist0": 1.15,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:IOTXUSD"
+ },
+ {
+  "date": "2026-12-11",
+  "sym": "GEOD",
+  "dist0": 1.24,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-11",
+  "sym": "BTT",
+  "dist0": 6.72,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:BTTUSD"
  }
 ]
