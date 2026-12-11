@@ -870,5 +870,29 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:BTTUSD"
+ },
+ {
+  "date": "2026-12-12",
+  "sym": "AHT",
+  "dist0": 1.64,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:AHTUSD"
+ },
+ {
+  "date": "2026-12-12",
+  "sym": "CKB",
+  "dist0": 4.82,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:CKBUSD"
+ },
+ {
+  "date": "2026-12-12",
+  "sym": "FORT",
+  "dist0": 6.94,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:FORTUSD"
  }
 ]
