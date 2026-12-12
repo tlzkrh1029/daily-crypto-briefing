@@ -894,5 +894,29 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:FORTUSD"
+ },
+ {
+  "date": "2026-12-13",
+  "sym": "ALGO",
+  "dist0": 1.37,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ALGOUSD"
+ },
+ {
+  "date": "2026-12-13",
+  "sym": "GMX",
+  "dist0": 3.28,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GMXUSD"
+ },
+ {
+  "date": "2026-12-13",
+  "sym": "AT",
+  "dist0": 9.54,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ATAPUSD"
  }
 ]
