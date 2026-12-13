@@ -918,5 +918,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ATAPUSD"
+ },
+ {
+  "date": "2026-12-14",
+  "sym": "ICNT",
+  "dist0": 5.14,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ICNTUSD"
+ },
+ {
+  "date": "2026-12-14",
+  "sym": "SHELL",
+  "dist0": 7.29,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:SHELLMUSD"
  }
 ]
