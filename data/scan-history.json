@@ -934,5 +934,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:SHELLMUSD"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "FORT",
+  "dist0": 0.07,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:FORTUSD"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "CARDS",
+  "dist0": 2.09,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:CARDSCUSD"
  }
 ]
