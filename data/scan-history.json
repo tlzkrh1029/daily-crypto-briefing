@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-10-19",
-  "sym": "VTHO",
-  "dist0": 1.54,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:VTHOUSD"
- },
- {
-  "date": "2026-10-19",
-  "sym": "ACX",
-  "dist0": 1.94,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:ACXUSD"
- },
- {
   "date": "2026-10-23",
   "sym": "METIS",
   "dist0": 0.18,
@@ -926,5 +910,37 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:CARDSCUSD"
+ },
+ {
+  "date": "2026-12-19",
+  "sym": "GEOD",
+  "dist0": 0.6,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-19",
+  "sym": "ALGO",
+  "dist0": 1.71,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ALGOUSD"
+ },
+ {
+  "date": "2026-12-19",
+  "sym": "USELESS",
+  "dist0": 5.58,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:USELESSUSD"
+ },
+ {
+  "date": "2026-12-19",
+  "sym": "LISTA",
+  "dist0": 9.52,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:LISTAUSD"
  }
 ]
