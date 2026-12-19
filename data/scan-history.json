@@ -942,5 +942,53 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:LISTAUSD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "GMX",
+  "dist0": 0.39,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GMXUSD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "SOON",
+  "dist0": 1.68,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:SOON2USD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "STRK",
+  "dist0": 2.06,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:STRKSUSD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "NMR",
+  "dist0": 2.58,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:NMRUSD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "PUMP",
+  "dist0": 4.81,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:PUMPFUSD"
+ },
+ {
+  "date": "2026-12-20",
+  "sym": "PEPE",
+  "dist0": 4.91,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:PEPEUSD"
  }
 ]
