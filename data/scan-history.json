@@ -990,5 +990,45 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:PEPEUSD"
+ },
+ {
+  "date": "2026-12-21",
+  "sym": "SOMI",
+  "dist0": 0.04,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:SOMIUSD"
+ },
+ {
+  "date": "2026-12-21",
+  "sym": "ENA",
+  "dist0": 0.9,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ENAUSD"
+ },
+ {
+  "date": "2026-12-21",
+  "sym": "INJ",
+  "dist0": 2.22,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:INJUSD"
+ },
+ {
+  "date": "2026-12-21",
+  "sym": "GEOD",
+  "dist0": 2.43,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-21",
+  "sym": "MMT",
+  "dist0": 6.17,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:MMTMOUSD"
  }
 ]
