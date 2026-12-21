@@ -1030,5 +1030,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:MMTMOUSD"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "CKB",
+  "dist0": 0.45,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:CKBUSD"
  }
 ]
