@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-24",
-  "sym": "ACX",
-  "dist0": 5.66,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:ACXUSD"
- },
- {
   "date": "2026-10-25",
   "sym": "CPOOL",
   "dist0": 0.38,
@@ -1022,5 +1014,37 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:CKBUSD"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "PUMP",
+  "dist0": 0.07,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:PUMPFUSD"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "NEAR",
+  "dist0": 0.46,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:NEARUSD"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "GEOD",
+  "dist0": 1.45,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "ALGO",
+  "dist0": 9.47,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ALGOUSD"
  }
 ]
