@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-10-25",
-  "sym": "CPOOL",
-  "dist0": 0.38,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:CPOOLUSD"
- },
- {
   "date": "2026-10-26",
   "sym": "GPS",
   "dist0": 0.05,
@@ -1046,5 +1038,13 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ALGOUSD"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "SOMI",
+  "dist0": 3.37,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:SOMIUSD"
  }
 ]
