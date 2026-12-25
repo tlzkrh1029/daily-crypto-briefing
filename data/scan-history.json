@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "sym": "GPS",
-  "dist0": 0.05,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:GPSUSD"
- },
- {
-  "date": "2026-10-26",
-  "sym": "REZ",
-  "dist0": 0.6,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:REZUSD"
- },
- {
-  "date": "2026-10-26",
-  "sym": "EDEN",
-  "dist0": 3.24,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:EDENOUSD"
- },
- {
   "date": "2026-10-27",
   "sym": "OSMO",
   "dist0": 7.95,
@@ -1046,5 +1022,45 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:SOMIUSD"
+ },
+ {
+  "date": "2026-12-26",
+  "sym": "ENA",
+  "dist0": 0.05,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ENAUSD"
+ },
+ {
+  "date": "2026-12-26",
+  "sym": "NEAR",
+  "dist0": 0.61,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:NEARUSD"
+ },
+ {
+  "date": "2026-12-26",
+  "sym": "MMT",
+  "dist0": 1.01,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:MMTMOUSD"
+ },
+ {
+  "date": "2026-12-26",
+  "sym": "INJ",
+  "dist0": 2.93,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:INJUSD"
+ },
+ {
+  "date": "2026-12-26",
+  "sym": "GEOD",
+  "dist0": 5.06,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:GEODNUSD"
  }
 ]
