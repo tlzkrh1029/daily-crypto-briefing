@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-10-30",
-  "sym": "CPOOL",
-  "dist0": 1.84,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:CPOOLUSD"
- },
- {
-  "date": "2026-10-30",
-  "sym": "SOMI",
-  "dist0": 5.09,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:SOMIUSD"
- },
- {
   "date": "2026-11-01",
   "sym": "SOMI",
   "dist0": 2.2,
@@ -1022,5 +1006,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:GEODNUSD"
+ },
+ {
+  "date": "2026-12-30",
+  "sym": "UNI",
+  "dist0": 1.26,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:UNIUSD"
+ },
+ {
+  "date": "2026-12-30",
+  "sym": "ICNT",
+  "dist0": 4.96,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:ICNTUSD"
  }
 ]
