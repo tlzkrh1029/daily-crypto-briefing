@@ -1022,5 +1022,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:ICNTUSD"
+ },
+ {
+  "date": "2026-12-31",
+  "sym": "NEAR",
+  "dist0": 1.58,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:NEARUSD"
+ },
+ {
+  "date": "2026-12-31",
+  "sym": "EDEN",
+  "dist0": 4.6,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:EDENOUSD"
  }
 ]
