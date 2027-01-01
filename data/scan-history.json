@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-11-02",
-  "sym": "OGN",
-  "dist0": 0.36,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:OGNUSD"
- },
- {
-  "date": "2026-11-02",
-  "sym": "BTC",
-  "dist0": 0.45,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:BTCUSD"
- },
- {
-  "date": "2026-11-02",
-  "sym": "RLC",
-  "dist0": 0.82,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:RLCUSD"
- },
- {
-  "date": "2026-11-02",
-  "sym": "REZ",
-  "dist0": 1.66,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:REZUSD"
- },
- {
-  "date": "2026-11-02",
-  "sym": "C",
-  "dist0": 2.68,
-  "src": "tv",
-  "unit": "USD",
-  "tv": "CRYPTO:CHUSD"
- },
- {
   "date": "2026-11-03",
   "sym": "BNB",
   "dist0": 0.26,
@@ -1022,5 +982,21 @@
   "src": "tv",
   "unit": "USD",
   "tv": "CRYPTO:SOMIUSD"
+ },
+ {
+  "date": "2027-01-02",
+  "sym": "DBR",
+  "dist0": 3.15,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:DBRDUSD"
+ },
+ {
+  "date": "2027-01-02",
+  "sym": "TRUST",
+  "dist0": 7.76,
+  "src": "tv",
+  "unit": "USD",
+  "tv": "CRYPTO:TRUSTIUSD"
  }
 ]
